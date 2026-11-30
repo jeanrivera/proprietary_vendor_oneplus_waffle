@@ -2316,3 +2316,4 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.displaypanelfeature-service \
     vendor.pixelworks.hardware.feature-service \
     irisConfig
+PRODUCT_PACKAGES += libui-stock

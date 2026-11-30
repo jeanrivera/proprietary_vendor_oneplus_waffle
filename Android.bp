@@ -12468,6 +12468,7 @@ cc_prebuilt_library_shared {
     relative_install_path: "hw",
     prefer: true,
     device_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -13000,6 +13001,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libEIS",
+    check_elf_files: false,
     owner: "oneplus",
     strip: {
         none: true,
@@ -13029,6 +13031,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libEISLive",
+    check_elf_files: false,
     owner: "oneplus",
     strip: {
         none: true,
@@ -13278,6 +13281,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libHIS",
+    check_elf_files: false,
     owner: "oneplus",
     strip: {
         none: true,
@@ -17095,6 +17099,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     device_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17905,6 +17910,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsharebuffer_impl",
+    check_elf_files: false,
     owner: "oneplus",
     strip: {
         none: true,
@@ -19543,4 +19549,23 @@ cc_prebuilt_binary {
     },
     prefer: true,
     device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libui-stock",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libui-stock.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+    prefer: true,
+    check_elf_files: false,
 }
