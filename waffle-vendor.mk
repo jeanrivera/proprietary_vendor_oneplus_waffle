@@ -1365,6 +1365,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/waffle/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_8.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_8.txt \
     vendor/oneplus/waffle/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_9.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_9.txt \
     vendor/oneplus/waffle/proprietary/vendor/etc/media_codecs_dolby_vision.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_vision.xml \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/soundfx/libswdap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswdap.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/soundfx/libdlbvol.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdlbvol.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/soundfx/libswgamedap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswgamedap.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/soundfx/libswvqe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswvqe.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/soundfx/libswspatializer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswspatializer.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/libdlbpreg.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbpreg.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/libspatializerparamstorage.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspatializerparamstorage.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/libstagefright_foundation-spatial.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation-spatial.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/libdolbyeffect_4.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdolbyeffect_4.1.so \
+    vendor/oneplus/waffle/proprietary/vendor/lib64/liboplusdolbyeffect_4.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboplusdolbyeffect_4.1.so \
     vendor/oneplus/waffle/proprietary/odm/lib64/libstagefright_foundation-v33.so:$(TARGET_COPY_OUT_ODM)/lib64/libstagefright_foundation-v33.so \
     vendor/oneplus/waffle/proprietary/odm/lib64/android.hardware.media.c2-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/android.hardware.media.c2-V1-ndk.so \
     vendor/oneplus/waffle/proprietary/odm/lib64/libcodec2_soft_common.so:$(TARGET_COPY_OUT_ODM)/lib64/libcodec2_soft_common.so \
