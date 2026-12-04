@@ -1365,6 +1365,9 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/waffle/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_8.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_8.txt \
     vendor/oneplus/waffle/proprietary/odm/etc/lvacfs_params/2mic/audiozoom_9.txt:$(TARGET_COPY_OUT_ODM)/etc/lvacfs_params/2mic/audiozoom_9.txt \
     vendor/oneplus/waffle/proprietary/vendor/etc/media_codecs_dolby_vision.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_vision.xml \
+    vendor/oneplus/waffle/proprietary/odm/lib64/libstagefright_foundation-v33.so:$(TARGET_COPY_OUT_ODM)/lib64/libstagefright_foundation-v33.so \
+    vendor/oneplus/waffle/proprietary/odm/lib64/android.hardware.media.c2-V1-ndk.so:$(TARGET_COPY_OUT_ODM)/lib64/android.hardware.media.c2-V1-ndk.so \
+    vendor/oneplus/waffle/proprietary/odm/lib64/libcodec2_soft_common.so:$(TARGET_COPY_OUT_ODM)/lib64/libcodec2_soft_common.so \
     vendor/oneplus/waffle/proprietary/odm/etc/mixer_paths.xml:$(TARGET_COPY_OUT_ODM)/etc/mixer_paths.xml \
     vendor/oneplus/waffle/proprietary/odm/etc/resourcemanager.xml:$(TARGET_COPY_OUT_ODM)/etc/resourcemanager.xml \
     vendor/oneplus/waffle/proprietary/odm/etc/sensor/config/json_list:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/json_list \
