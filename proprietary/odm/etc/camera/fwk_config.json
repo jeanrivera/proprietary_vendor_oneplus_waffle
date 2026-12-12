@@ -460,11 +460,10 @@
         "previewSizeForAPI1Height": 1080
     },
     "com.shuru.nearme": {
-        "previewSizeForAPI1Width": 2160,
+        "previewSizeForAPI1Width": 2560,
         "previewSizeForAPI1Height": 1440,
-        "resolutionFilterForNotAddSizeAPI1": [
-            "1920x1080"
-        ]
+        "maxWidthFilterForNotAddSizeAPI1": 2560,
+        "maxHeightFilterForNotAddSizeAPI1": 1440
     },
     "com.playfake.instafake.funsta": {
         "previewSizeForAPI1Width": 2160,

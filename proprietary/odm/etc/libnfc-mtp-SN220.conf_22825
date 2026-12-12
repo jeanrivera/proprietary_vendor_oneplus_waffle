@@ -65,6 +65,11 @@ NXP_ACT_PROP_EXTN={2F, 02, 00}
 # NFC forum profile settings
 NXP_NFC_PROFILE_EXTN={20, 02, 05, 01, A0, 44, 01, 00}
 
+#########################################################################
+#Reset Control After Silent Poll
+#The following configuration flag is used to control reset behavior after a silent poll:
+NXP_SILENT_MODE_FLAG=0x01
+
 ###############################################################################
 # NXP TVDD configurations settings
 # Allow NFCC to configure External TVDD, two configurations (1 and 2) supported,
@@ -1036,3 +1041,10 @@ ENABLE_VEN_TOGGLE=0x01
 ################################################################################
 #define the NXP_EXTENDED_FIELD_DETECT_MODE to 0x01 as default
 NXP_EXTENDED_FIELD_DETECT_MODE=0x01
+
+################################################################################
+# Configure the NFC Extras to open and use a static pipe.  If the value is
+# not set or set to 0, then the default is use a dynamic pipe based on a
+# destination gate (see NFA_HCI_DEFAULT_DEST_GATE).  Note there is a value
+# for each SIM1, SIM2 etc based on the number of SIM's supported.
+OFF_HOST_SIM_PIPE_IDS={0A:23}
