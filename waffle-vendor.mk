@@ -1990,7 +1990,6 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.camera.aon-service-impl \
     vendor.oplus.hardware.cammidasservice@1.0 \
     vendor.oplus.hardware.cwb@1.0 \
-    vendor.oplus.hardware.displaycolorfeature-V1-ndk_vendor \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
@@ -2246,7 +2245,6 @@ PRODUCT_PACKAGES += \
     libyuvwrapper \
     libzlib \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
-    vendor.oplus.hardware.displaycolorfeature-V1-ndk \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     vendor.pixelworks.hardware.display-impl-i7 \
     vendor.pixelworks.hardware.display-impl-i7p \
